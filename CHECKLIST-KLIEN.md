@@ -1,22 +1,22 @@
 # Checklist untuk Ferdi
 
-## Yang perlu kamu isi / putuskan
+## Sebelum/sesudah deploy
+- [ ] Upload ke GitHub, import ke Vercel, hubungkan Upstash Redis, isi 3 variabel admin, Redeploy (lihat README).
+- [ ] Buka `/kelola-0153a201`, masuk, lalu ganti sandi bawaan dengan sandimu sendiri (`node buat-sandi.js`).
+- [CEK] `ferdiricson.vercel.app` harus masih tersedia; bila tidak, ubah `url` di content.js dan og:image di index.html.
 
-- [ISI: foto profil] Simpan sebagai `foto-ferdi.jpg` (persegi, minimal 600 px), lalu isi `photo` di `content.js`. Sebelum itu, situs menampilkan monogram "FR".
-- [ISI: bagian Mengajar] Lokasi, mata pelajaran, jenjang, dan sejak kapan. Isi lewat `/#admin`, lalu unduh `content.js` dan deploy ulang. Saat ini bagian itu disembunyikan.
-- [CEK: link LinkedIn] Saya menulis `https://www.linkedin.com/in/ferdiricson` dari handle "ferdiricson". Pastikan alamat profil aslinya sama; kalau beda, ubah `linkedin` di `content.js`.
-- [CEK: nomor WhatsApp] 081253462189 dipakai sebagai wa.me/6281253462189. Pastikan nomornya aktif WhatsApp.
-- [CEK: nama Vercel] Pastikan `ferdiricson.vercel.app` masih tersedia saat deploy.
-- [CEK: preview Instagram] Setelah deploy, buka bagian Mentawai Project dan lihat apakah bingkai HP menampilkan profil @mentawaiproject.id. Kamu bilang akan mengirim profil IG-nya; jika handle berbeda, ubah `mentawai.handle` dan `mentawai.url`.
-- [CEK: terjemahan Indonesia] Bagian Filosofi, Pilar, Proyek, Produk, Karya, dan Perjalanan awalnya berbahasa Inggris. Terjemahannya saya yang buat; baca dan sesuaikan dengan gayamu.
-- [CEK: teks yang saya susun] Dua bagian berikut saya tulis dari deskripsimu, bukan dari tulisanmu sendiri. Sesuaikan jika ada yang kurang pas:
-  - "Sekilas proyek" di Karya Pilihan (tujuan, bentuk, peran). Hanya memakai fakta dari datamu; tidak ada angka dampak atau testimoni.
-  - "Pertanyaan untuk direnungkan" di Ide & Perspektif (satu pertanyaan per topik).
-- [ISI: tulisan nyata] Kalau nanti punya artikel atau konten, bagian Ide bisa diganti dengan daftar tulisan.
+## Isi yang perlu kamu lengkapi di panel admin
+- [ISI: foto profil Instagram Mentawai Project] Tab Instagram > Foto profil. Sebelum itu tampil monogram "MP".
+- [ISI: angka profil IG (opsional)] Kosongkan bila tidak mau tampil. Angka manual tidak otomatis berubah; gunakan IG_ACCESS_TOKEN untuk angka langsung.
+- [ISI: foto postingan IG (opsional)] Tab Instagram > Foto postingan.
+- [ISI: bagian Mengajar] Lokasi, mata pelajaran, jenjang, sejak kapan; lalu nyalakan di tab Tampilan.
+- [ISI: tautan produk] Tab Tautan atau Produk.
+- [CEK: LinkedIn] Alamat ditulis `linkedin.com/in/ferdiricson` dari handle-mu; ubah di tab Kontak bila beda.
+- [CEK: WhatsApp] 081253462189 dipakai sebagai wa.me/6281253462189.
+- [CEK: terjemahan Indonesia] Terjemahan selain Beranda dan Tentang buatan Claude; baca dan sesuaikan di tab Teks.
+- [CEK: teks susunan Claude] "Sekilas proyek" dan "pertanyaan renungan" disusun dari datamu; tanpa angka dampak atau testimoni.
 
-## Izin dan kepatuhan
-
-- Tidak ada testimoni, angka dampak, atau klaim hasil yang dikarang.
-- Nama beasiswa "Tangan Pengharapan" disebut persis seperti di datamu; pastikan penyebutannya diizinkan pemberi beasiswa.
-- Situs tidak menyimpan data pengunjung. Formulir pesan hanya membuka WhatsApp.
-- Embed Instagram adalah konten dari Instagram; pengunjung yang membukanya tunduk pada kebijakan Instagram.
+## Kepatuhan
+- Tidak ada testimoni atau klaim hasil karangan.
+- Nama beasiswa "Tangan Pengharapan" dan kaos pada fotomu sesuai datamu; pastikan penyebutan itu diperbolehkan pemberi beasiswa.
+- Situs tidak menyimpan data pengunjung; formulir pesan hanya membuka WhatsApp.

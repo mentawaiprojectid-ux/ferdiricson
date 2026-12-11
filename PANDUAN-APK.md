@@ -9,7 +9,7 @@ Portofolio ini sudah bisa dibuka siapa saja di Chrome dan di-install lewat menu 
 3. Pilih **Package for stores → Android**.
 4. Package ID yang disarankan: `id.zerotoone.ferdiricson`. Nama aplikasi: `Ferdi Ricson`. Nama pendek: `Ferdi`.
 5. Biarkan opsi signing dibuat otomatis, lalu unduh paketnya. **Simpan file keystore dan sandinya baik-baik**; tanpa itu kamu tidak bisa merilis pembaruan.
-6. Dalam paket ada file `assetlinks.json`. Tempatkan di proyek pada folder `.well-known/assetlinks.json` lalu deploy ulang, supaya aplikasi tidak menampilkan bilah alamat Chrome. (Folder `.well-known` hanya boleh ditambahkan di luar ZIP datar ini, karena ZIP ini sengaja tanpa subfolder.)
+6. Dalam paket ada file `assetlinks.json`. Tempatkan di proyek pada folder `.well-known/assetlinks.json` lalu deploy ulang, supaya aplikasi tidak menampilkan bilah alamat Chrome. (Tambahkan folder `.well-known` ke repositori GitHub bersama berkas lainnya.)
 
 ## Ukuran ikon yang dipakai
 

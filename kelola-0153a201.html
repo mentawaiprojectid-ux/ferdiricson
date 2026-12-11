@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B0B0C">
+<title>Panel Admin — Ferdi Ricson</title>
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="stylesheet" href="admin.css">
+<script src="theme-init.js"></script>
+</head>
+<body>
+<main id="app">
+  <section id="login" class="login card" hidden>
+    <span class="mono">FR</span>
+    <h1>Panel Admin</h1>
+    <p class="muted">Masuk untuk mengubah isi portofolio.</p>
+    <form id="login-form" novalidate>
+      <label>Username<input name="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+      <label>Sandi<input name="p" type="password" autocomplete="current-password" required></label>
+      <p class="err" id="login-err" role="alert"></p>
+      <button class="btn pri" type="submit" id="login-btn">Masuk</button>
+    </form>
+  </section>
+
+  <section id="panel" hidden>
+    <header class="bar">
+      <div class="bar-l"><span class="mono">FR</span><div><b>Panel Admin</b><small id="meta">Memuat…</small></div></div>
+      <div class="bar-r">
+        <a class="btn" href="./" target="_blank" rel="noopener">Lihat situs</a>
+        <button type="button" class="btn pri" id="save" disabled>Simpan</button>
+        <button type="button" class="btn" id="logout">Keluar</button>
+      </div>
+    </header>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Bagian panel"></nav>
+    <div id="view" role="tabpanel"></div>
+  </section>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="filepick" accept="image/jpeg,image/png,image/webp" hidden>
+<script src="common.js"></script>
+<script src="content.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
